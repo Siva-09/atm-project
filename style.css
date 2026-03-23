@@ -1,0 +1,52 @@
+body{
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    font-family: Arial;
+    color: white;
+}
+
+.atm-box{
+    width: 380px;
+    padding: 25px;
+    background: rgba(0,0,0,0.7);
+    border-radius: 15px;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    box-shadow: 0 0 20px cyan;
+}
+
+input{
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button{
+    width: 95%;
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    background: green;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: darkgreen;
+}
+
+.hidden{
+    display: none;
+}
+
+#historyBox{
+    text-align: left;
+    font-size: 14px;
+    margin-top: 10px;
+}

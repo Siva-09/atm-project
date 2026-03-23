@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ATM Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="atm-box" id="loginBox">
+    <h2>🏧 ATM Login</h2>
+    <input type="password" id="pin" placeholder="Enter PIN">
+    <button onclick="login()">Enter</button>
+    <p id="msg"></p>
+    
+</div>
+
+<div class="atm-box hidden" id="menuBox">
+    <h2 id="welcome"></h2>
+
+    <button onclick="deposit()">Deposit</button>
+    <button onclick="withdraw()">Withdraw</button>
+    <button onclick="showHistory()">Transaction History</button>
+    <button onclick="showBalance()">Check Balance</button>
+    <button onclick="logout()">Logout</button>
+
+    <h3 id="output"></h3>
+    <div id="historyBox"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
